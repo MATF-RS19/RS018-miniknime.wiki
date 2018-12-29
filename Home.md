@@ -11,4 +11,6 @@ Work done:
 * Reimplemented base classes
 * Added functions to process and propagate data
 
+Plans for next week:
+* Improving base classes and bug fixing
 
