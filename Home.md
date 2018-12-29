@@ -1,4 +1,4 @@
-MiniKnime project
+# MiniKnime project
 
 Work progress:
 
