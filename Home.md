@@ -11,6 +11,11 @@ Work done:
 * Reimplemented base classes
 * Added functions to process and propagate data
 
+31.12.2018 - 6.1.2019
+Work done:
+* Improved functions for data propagation and procession
+* Created basic look of UI
+
 Plans for next week:
 * Improving base classes and bug fixing
 
