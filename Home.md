@@ -19,6 +19,7 @@ Work done:
 7.1.2019 - 14.1.2019
 Work done:
 * Reimplemented GUI
+
 Still to do:
 * Finishing project
 
