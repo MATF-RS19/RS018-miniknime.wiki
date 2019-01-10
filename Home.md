@@ -16,6 +16,10 @@ Work done:
 * Improved functions for data propagation and procession
 * Created basic look of UI
 
+7.1.2019 - 14.1.2019
+Work done:
+*Reimplemented GUI
+
 Plans for next week:
-* Improving base classes and bug fixing
+* Finishing project
 
