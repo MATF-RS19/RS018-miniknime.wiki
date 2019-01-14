@@ -19,7 +19,10 @@ Work done:
 7.1.2019 - 14.1.2019
 Work done:
 * Reimplemented GUI
+* Added algorithms for nodes
+* Added dialogs for nodes and descriptions
+* Added specialized nodes for data processing
+* Enabled visual connection of nodes
 
-Still to do:
-* Finishing project
+
 
